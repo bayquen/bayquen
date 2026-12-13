@@ -1,6 +1,6 @@
 *(Pronounced as "by-ken")*
 
-### Road to breaking into tech (2025-Present).
+### Road to startup world (2025-Present).
 
 Fun... challenging... frustrating... yet gratifying and purposeful.
 
